@@ -1,16 +1,34 @@
-## Hi there 👋
+# AI BLACK TEAM
 
-<!--
-**AIBlackTeam/AIBlackTeam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full Stack Developer | AI Engineer | Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building AI platforms, SaaS products, automation systems, dashboards, and cybersecurity solutions.
+
+## Tech Stack
+
+- React
+- Next.js
+- TypeScript
+- JavaScript
+- Node.js
+- Python
+- AI Integration
+- Cybersecurity
+
+## Featured Projects
+
+### AI BLACK TEAM Academy
+Professional AI & Cybersecurity Learning Platform
+
+### AI Trading Platform
+Advanced AI-Powered Trading Dashboard
+
+### Telegram AI Bots
+Custom AI Automation Bots
+
+## Contact
+
+Telegram: @Kingg2095
+GitHub: AIBlackTeam
